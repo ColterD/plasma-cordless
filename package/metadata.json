@@ -7,6 +7,7 @@
         "Icon": "battery",
         "Category": "System Information",
         "Version": "1.0.0",
+        "License": "MIT",
         "Website": "https://github.com/ColterD/plasma-cordless"
     },
     "X-Plasma-API-Minimum-Version": "6.0"

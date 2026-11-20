@@ -72,3 +72,7 @@ The tests run the parser against sample `upower --dump` output. CI runs them on 
 ## Security
 
 See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
+
+## Licence
+
+[MIT](LICENSE)
