@@ -1,0 +1,15 @@
+# QML and JavaScript caches written by Qt
+*.qmlc
+*.jsc
+
+# Editors and OS
+*~
+*.swp
+.*.kate-swp
+.idea/
+.vscode/
+.DS_Store
+
+# Local agent and tooling state
+.claude/
+.omc/

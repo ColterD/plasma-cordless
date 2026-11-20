@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "io.github.colterd.cordless",
+        "Name": "Cordless",
+        "Description": "Battery levels for wireless mice, headsets and other peripherals",
+        "Icon": "battery",
+        "Category": "System Information",
+        "Version": "1.0.0",
+        "Website": "https://github.com/ColterD/plasma-cordless"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
