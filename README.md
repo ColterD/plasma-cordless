@@ -55,7 +55,23 @@ kpackagetool6 --type Plasma/Applet --install plasma-cordless/package
 
 Then right-click a panel, choose "Add or Manage Widgets", and add **Cordless**.
 
-To update after pulling changes, run the same command with `--upgrade` in place of `--install`, then restart Plasma with `systemctl --user restart plasma-plasmashell.service`.
+## Update
+
+From the directory containing your `plasma-cordless` clone, update the widget and restart Plasma to load it:
+
+```bash
+git -C plasma-cordless pull --ff-only &&
+    kpackagetool6 --type Plasma/Applet --upgrade plasma-cordless/package &&
+    systemctl --user restart plasma-plasmashell.service
+```
+
+## Uninstall
+
+Remove any Cordless widgets from your panels or desktop, then uninstall the package:
+
+```bash
+kpackagetool6 --type Plasma/Applet --remove io.github.colterd.cordless
+```
 
 ## Settings
 
